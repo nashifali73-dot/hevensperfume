@@ -413,7 +413,7 @@ h1, h2, h3, p { margin: 0; }
   .reels::-webkit-scrollbar { display: none; }
   .reels > * { flex: 0 0 62%; scroll-snap-align: start; }
 
-  .hero { height: 100vh; height: 100svh; min-height: 560px; }
+  .hero { height: 640px; min-height: 0; }
   .hero__img--desktop { display: none; }
   .hero__img--mobile { display: block; object-position: center; }
   .hero__text { left: 20px; right: 20px; bottom: 118px; }
