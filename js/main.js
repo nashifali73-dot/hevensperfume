@@ -79,7 +79,8 @@ document.addEventListener('click', (e) => {
 function initHeader() {
   const header = $('.site-header--overlay');
   if (header) {
-    const onScroll = () => header.classList.toggle('is-stuck', window.scrollY > 520);
+    const hero = $('.hero');
+    const onScroll = () => header.classList.toggle('is-stuck', window.scrollY > (hero ? hero.offsetHeight - 120 : 520));
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
   }

@@ -43,7 +43,7 @@ h1, h2, h3, p { margin: 0; }
 }
 :focus-visible { outline: 2px solid #000; outline-offset: 2px; }
 
-.container { max-width: var(--page); margin: 0 auto; padding-left: var(--gutter); padding-right: var(--gutter); }
+.container { max-width: 1460px; margin: 0 auto; padding-left: var(--gutter); padding-right: var(--gutter); }
 .section { padding-top: 40px; padding-bottom: 40px; }
 
 /* ---------- Buttons ---------- */
@@ -139,8 +139,8 @@ h1, h2, h3, p { margin: 0; }
 .drawer__close { align-self: flex-end; }
 
 /* ---------- Product card ---------- */
-.grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px 4px; }
-.grid-4--flush { gap: 24px 0; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px 14px; }
+.grid-4--flush { gap: 28px 14px; }
 .card { display: flex; flex-direction: column; }
 .card.is-hidden { display: none; }
 .card__media { position: relative; aspect-ratio: 4 / 5; background: var(--plate); overflow: hidden; display: block; }
@@ -159,7 +159,7 @@ h1, h2, h3, p { margin: 0; }
 .card__add { width: 44px; height: 44px; margin: -14px -12px 0 0; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 300; color: #111; background: none; border: 0; }
 
 /* ---------- Home hero ---------- */
-.hero { position: relative; height: 860px; overflow: hidden; background: #1b1a18; }
+.hero { position: relative; height: 100vh; height: 100svh; min-height: 600px; overflow: hidden; background: #1b1a18; }
 .hero__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
 .hero__img--mobile { display: none; }
 .hero__shade { position: absolute; inset: 0; background: linear-gradient(to top, rgba(8,10,6,.62), rgba(8,10,6,0) 42%), linear-gradient(to bottom, rgba(8,10,6,.35), rgba(8,10,6,0) 18%); }
@@ -217,7 +217,7 @@ h1, h2, h3, p { margin: 0; }
 .launch__dots span:first-child { width: 22px; background: #fff; }
 
 /* ---------- Video cards ---------- */
-.reels { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.reels { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
 .reel { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
 .reel__media { position: relative; aspect-ratio: 3 / 5; border-radius: 14px; overflow: hidden; background: #222; }
 .reel__media > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
@@ -243,7 +243,7 @@ h1, h2, h3, p { margin: 0; }
 .review p { font-size: 15px; line-height: 1.6; color: var(--ink); }
 .review small { font-size: 12px; color: var(--soft); }
 .certs { background: var(--panel); padding: 32px var(--gutter); }
-.certs__grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.certs__grid { max-width: 1360px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
 .cert { display: flex; align-items: center; gap: 14px; }
 .cert__icon { width: 46px; height: 46px; border-radius: 50%; background: #fff; border: 1px solid #e2e2e2; display: flex; align-items: center; justify-content: center; flex: none; }
 .cert strong { display: block; font-size: 13px; font-weight: 600; color: #000; letter-spacing: .4px; }
@@ -408,12 +408,12 @@ h1, h2, h3, p { margin: 0; }
   .site-header__inner { padding: 0 12px; min-height: 56px; }
   .logo img { height: 40px; }
 
-  .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 8px; }
+  .grid-4, .grid-4--flush { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 8px; row-gap: 24px; }
   .reels { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 10px; margin-right: -16px; padding-right: 16px; scrollbar-width: none; }
   .reels::-webkit-scrollbar { display: none; }
   .reels > * { flex: 0 0 62%; scroll-snap-align: start; }
 
-  .hero { height: 640px; }
+  .hero { height: 100vh; height: 100svh; min-height: 560px; }
   .hero__img--desktop { display: none; }
   .hero__img--mobile { display: block; object-position: center; }
   .hero__text { left: 20px; right: 20px; bottom: 118px; }
